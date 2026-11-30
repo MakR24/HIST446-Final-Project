@@ -85,11 +85,14 @@ A historical map is a source, so close-read it before you georeference it. Open 
 
 1.  On the 1887 map, follow the railroad across the township. How far does it pass from Smithfield? Which roads connect Smithfield to Selma?
 
-> 
+> The railroad is about a mile north of Smithfield. The main road that connected Smithfield to Selma is S Co Rd 625 E, or Liberty Road. 
 
 2.  Read the "Liberty Township Business References" at the top of the 1887 page. Which businesses are in Selma, and which in Smithfield? What does that list suggest about where trade had moved by 1887?
 
-> 
+> According to (https://www.newspapers.com/image/249108107/?search-id=b3b98780-e555-4b3b-8c7f-77b00e192696&search-rank=9&clipping_id=new - Obituarty). Thomas Harrington taught in both Muncie and Selma, but the date I think aligns closer to the time he spent in Selma. 
+>Bailey and Thornburg were based in Selma, 
+> Nathan Shroyer based in Selma (https://www.newspapers.com/image/576728123/?match=2&terms=%22Nathan%20Shroyer%22&search-id=854224c8-0642-498d-a796-d8abcaae1c5c&search-rank=4 - Nathan Shroyer and Family)
+>
 
 3.  On the 1861 map, find the sections the railroad crosses (use the 1887 map as a guide: both use the same grid of numbered sections). Who owned land along the line nine years after it arrived?
 
