@@ -33,7 +33,7 @@ Read the explanation before you run each chunk. The steps run in order, so each 
 ### Your census years vs. what happened between them
 
 | Census | What happened around it |
-|----|----|
+|------------------------------------|------------------------------------|
 | 1850 | Smithfield a river village (platted 1830) |
 | 1860 | The Indianapolis and Bellefontaine railroad reaches Liberty Township (1852); Selma platted (1852) |
 | 1870 |  |
@@ -57,7 +57,7 @@ Your work lives in two folders named after you:
 - **`data/rojas/`** holds your datasets: the sources you download, and every dataset this workspace makes from them (cleaned, processed, counted).
 - **`output/rojas/`** holds what you make to show: charts, maps, and your writing.
 
-```
+```         
 HIST446-Final-Project/
 ├── HIST446-Final-Project.Rproj         ← open this first
 ├── README.md                           ← how to get, update and commit the repository
@@ -229,9 +229,9 @@ When you're sure, replace `0` with each year's value in `liberty_mcdpop` below.
 # Liberty Township in 1850, 1860 and 1870: its population (MCDPOP), from Section 5
 liberty_mcdpop <- tribble(
   ~year, ~mcdpop,
-   1850, 0,
-   1860, 0,
-   1870, 0,
+   1850, 1171,
+   1860, 1525,
+   1870, 1639,
 )
 ```
 
@@ -255,9 +255,9 @@ Replace `0` with the right ED numbers in `liberty_eds`, one row per year and ED.
 # Liberty Township in 1880, 1900 and 1910: its enumeration district (ED) numbers, from Section 5
 liberty_eds <- tribble(
   ~year, ~enumdist,
-    1880, 0,
-    1900, 0,
-    1910, 0,
+    1880, 1651,
+    1900, 1643,
+    1910, 1738,
 )
 ```
 
@@ -310,15 +310,19 @@ Pick one census before 1870 and one after. On Ancestry, copy the exact occupatio
 
 1.  Which words did enumerators use? Did "day laborer" replace "laborer," or appear next to it?
 
-> 
+> Day Laborer definitely replaced Laborer for at least in 1870 and 1900. We don't have a record for 1890, and the 1880 census specifically for Smithfield just has the indivudials working on a farm listed at "Works on Farm".
 
 2.  Did the instructions to enumerators change? The [IPUMS enumeration instructions](https://usa.ipums.org/usa/voliii/tEnumInstr.shtml) for each census year will tell you.
 
-> 
+> For 1870: "Be very particular to distinguish between farmers and farm laborers. In agricultural regions this should be one of the points to which the assistant marshal should especially direct his attention."
+>
+> For 1900: "Do not confuse a farmer with a farm laborer. If a person works on a farm for a stated wage (in money or its equivalent), even though he may be a son or other relative of the person who conducts the farm, he should be entered as a farm laborer, and not as a farmer..."
+>
+> "Do not confuse a day laborer at work for the city, town, or at odd jobs with a farm laborer at work on the farm or plantation or in the employ of gardeners, nurserymen, etc., Do not say simply "laborer," but state in every case the kind of work done, as day laborer, farm laborer, garden laborer, etc. If a person is a laborer in a mill, workshop, or factory, specify the fact, in addition to the word laborer, as laborer (cement works), etc."
 
 3.  Do you agree with IPUMS that these are the same job?
 
-> 
+> Maybe it's because my population sample is too small and a lot of the work was agriculture based because of the area the county is in, but from what I saw, there was no other specified types of labor with Day labor. Farming was seperate, but there was no farm laborer like in the later census.
 
 ## 7. Occupations over time
 
