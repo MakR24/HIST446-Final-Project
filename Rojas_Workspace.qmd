@@ -458,7 +458,7 @@ comparison %>%
 
 Does the `gas and oil` group appear in 1900 and 1910? Is Liberty Township ahead of or behind the county? Remember that Muncie (Center Township) is in the county numbers, and Muncie's boom was industrial: glass, iron and factories. That's what the `factories` group is for.
 
-> 
+> NOTE TO ASK FOR HELP CAUSE THE GRAPH FOR LIBERTY TOWNSHIP ISN'T WORKING PAST 1870 
 
 ## 8. Who worked?
 
@@ -606,6 +606,8 @@ Does the number of people grow or reduce from census to census? Do these numbers
 
 Your groups count occupations you chose. Let the census suggest some: which occupations and industries appear in Liberty Township for the **first time** in each census?
 
+# NOTE: These also didn't work VV get help wednesday too
+
 ```{r}
 #| label: eda-new-occupations
 
@@ -641,4 +643,4 @@ first_seen_industry %>%
 
 Which new occupations in 1900 and 1910 belong to the gas and oil boom, to the railroad, or to Selma's growth as a town? Which ones would you want to find in the newspapers? Write down two or three ideas. They're the start of your Method Selection assignment.
 
-> 
+> Oil pumper. Railroad Laborer - Railroad (Method selection finished prior to answering)
