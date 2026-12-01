@@ -350,7 +350,7 @@ group_patterns <- tribble(
   "trade",                "occupation_text", "manager|proprietor|sales|clerical|clerk|dealer",
   "professional",         "occupation_text", "physician|teacher|clergy|lawyer|professional|technical",
   "crafts",               "occupation_text", "craftsm|carpenter|blacksmith|mason|shoemaker|cabinet|painter|tailor|mechanic|operative",
-  "domestic",             "occupation_text", "private household|servant|housekeeper|laundress"
+  "domestic",             "occupation_text", "private household|servant|housekeeper|laundress|weavers, textile"
 )
 
 liberty$group <- NA_character_ # create the group column with empty values first

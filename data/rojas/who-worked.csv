@@ -1,0 +1,14 @@
+year,sex_label,status,n,percent
+1850,Male,no occupation listed,4,1.3
+1850,Male,occupation listed,306,98.7
+1850,Female,no occupation listed,271,100
+1860,Male,no occupation listed,116,27.2
+1860,Male,occupation listed,311,72.8
+1860,Female,keeping house,10,2.6
+1860,Female,no occupation listed,335,88.6
+1860,Female,occupation listed,33,8.7
+1870,Male,no occupation listed,160,35.9
+1870,Male,occupation listed,286,64.1
+1870,Female,keeping house,293,63.6
+1870,Female,no occupation listed,164,35.6
+1870,Female,occupation listed,4,0.9
