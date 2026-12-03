@@ -85,22 +85,19 @@ A historical map is a source, so close-read it before you georeference it. Open 
 
 1.  On the 1887 map, follow the railroad across the township. How far does it pass from Smithfield? Which roads connect Smithfield to Selma?
 
-> The railroad is about a mile north of Smithfield. The main road that connected Smithfield to Selma is S Co Rd 625 E, or Liberty Road. 
+> The railroad is about a mile north of Smithfield. The main road that connected Smithfield to Selma is S Co Rd 625 E, or Liberty Road.
 
 2.  Read the "Liberty Township Business References" at the top of the 1887 page. Which businesses are in Selma, and which in Smithfield? What does that list suggest about where trade had moved by 1887?
 
-> According to (https://www.newspapers.com/image/249108107/?search-id=b3b98780-e555-4b3b-8c7f-77b00e192696&search-rank=9&clipping_id=new - Obituarty). Thomas Harrington taught in both Muncie and Selma, but the date I think aligns closer to the time he spent in Selma. 
->Bailey and Thornburg were based in Selma, 
-> Nathan Shroyer based in Selma (https://www.newspapers.com/image/576728123/?match=2&terms=%22Nathan%20Shroyer%22&search-id=854224c8-0642-498d-a796-d8abcaae1c5c&search-rank=4 - Nathan Shroyer and Family)
->
+> According to (https://www.newspapers.com/image/249108107/?search-id=b3b98780-e555-4b3b-8c7f-77b00e192696&search-rank=9&clipping_id=new - Obituarty). Thomas Harrington taught in both Muncie and Selma, but the date I think aligns closer to the time he spent in Selma. Bailey and Thornburg were based in Selma, Nathan Shroyer based in Selma (https://www.newspapers.com/image/576728123/?match=2&terms=%22Nathan%20Shroyer%22&search-id=854224c8-0642-498d-a796-d8abcaae1c5c&search-rank=4 - Nathan Shroyer and Family) J.N. Orr is based out of Selma:https://www.newspapers.com/image/548803992/?match=1&terms=%22JN%20Orr%22&search-id=ce751bb1-6d2b-4bee-9f7d-45b5bc77d3a0&search-rank=2 Norman E. Black is also based in Selma: https://www.newspapers.com/image/548816965/?article=05a81255-2894-4022-b042-6c8de1d19894&terms=%22Norman%20E.%20Black%22&search-id=102ae45b-98af-4118-9121-6383b349e87e&search-rank=2
 
 3.  On the 1861 map, find the sections the railroad crosses (use the 1887 map as a guide: both use the same grid of numbered sections). Who owned land along the line nine years after it arrived?
 
-> 
+>  Greenwalt, Hutchings, Fertich, Searls.
 
 4.  Who made each map, and for whom? (The 1887 atlas has a "List of Patrons": who were they? The 1861 map is hand-drawn, and its DMR record doesn't say who made it or why.) What would each mapmaker leave out?
 
-> 
+>  The patrons are all individuals who have prominent families in the area in both in Selma and Smithfield. One of the patrons Thomas E. Harrington is a business owner based out of Muncie and Selma. The mapmaker leaves out all of the geography, the purpose of the map is strictly to show property owners in Liberty Township. 
 
 ## 3. Georeference the 1887 Liberty map in Allmaps
 
@@ -119,11 +116,11 @@ We did this together in Exercise 7. This time you'll georeference the whole map 
 #| label: map-settings
 
 # From Allmaps, Part 3
-liberty_1887_tiles      <- "REPLACE-ME"   # the XYZ tile URL of your georeferenced 1887 Liberty map
-liberty_1887_annotation <- "REPLACE-ME"   # the Georeference Annotation URL (your record)
+liberty_1887_tiles      <- "https://allmaps.xyz/images/daec6cdf753ce71e/{z}/{x}/{y}@2x.png"   # the XYZ tile URL of your georeferenced 1887 Liberty map
+liberty_1887_annotation <- "https://annotations.allmaps.org/images/daec6cdf753ce71e"   # the Georeference Annotation URL (your record)
 
 # Optional: a second georeferenced map (see Part 7), e.g. the 1874 county map
-second_map_tiles <- "REPLACE-ME"
+second_map_tiles <- "https://allmaps.xyz/images/6acc0108b7304a64/{z}/{x}/{y}@2x.png"
 second_map_name  <- "Delaware County, 1874"
 
 # the logic below checks whether you georeferenced the 1887 map and/or an optional second map for Part 7
@@ -133,7 +130,7 @@ has_second <- second_map_tiles != "REPLACE-ME"
 
 Open your georeferenced map in [Allmaps Viewer](https://viewer.allmaps.org) (paste the annotation URL) and turn the map's transparency up and down. Does the 1887 map line up well with today's roads? If not, why?
 
-> 
+> The map lines up very well! I think using the railroad as a reference really helped, and some of the roads like "Orr rd" or "Jackson st" were especially easy to find because those roads usually pop up between roads that are surrounded by those individuals property. 
 
 ## 4. Places: the villages and the railroad
 
@@ -144,23 +141,27 @@ Now mark the places your argument is about. Find each one on your georeferenced 
 
 Leave a row as `NA` until you've found it. Rows with `NA` are skipped.
 
+ 
+40.189578, -85.216484
+
+
 ```{r}
 #| label: places
 
 villages <- tribble(
   ~place,       ~lat, ~lng, ~note,
-  "Smithfield", NA,   NA,   "River village on the White River",
-  "Selma",      NA,   NA,   "Platted 1852, beside the new railroad"
+  "Smithfield", 40.170371, -85.268435,   "River village on the White River",
+  "Selma",      40.191852, -85.268623,   "Platted 1852, beside the new railroad"
 )
 
 # points along the railroad, west to east
 railroad_points <- tribble(
   ~point, ~lat, ~lng,
-  1,      NA,   NA,
-  2,      NA,   NA,
-  3,      NA,   NA,
-  4,      NA,   NA,
-  5,      NA,   NA
+  1,      40.190316,   -85.268587,
+  2,      40.189578, -85.216484,
+  3,      40.189781, -85.235722,
+  4,      40.191403, -85.329812,
+  5,     40.190158, -85.254465
 )
 
 # remove NAs 
@@ -185,7 +186,7 @@ villages
 
 Measure the distance between Smithfield and the railroad on Google Maps (right-click, **Measure distance**). In your Historical Context, you wrote that the railroad drew trade about a mile and a half north, to Selma. Does the map agree?
 
-> 
+> Yes it's aproxx 1.4 miles
 
 ## 5. Liberty Township's boundary
 
@@ -204,7 +205,7 @@ townships %>% st_drop_geometry() %>% select(NAME)   # Delaware County's township
 
 This is today's boundary. Compare it with the 1874 county map ([id 256](https://dmr.bsu.edu/digital/collection/HistMaps/id/256)) or the 1887 atlas: did Liberty Township have the same shape in your period? If it didn't, remember to say so in your visualization caption.
 
-> 
+> The same shape is correct, it still is a sqaure. 
 
 ## 6. The layered map
 
