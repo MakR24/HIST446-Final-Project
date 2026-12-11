@@ -1,2 +1,4 @@
-occ1950_label,1850,1860,1870
-Laborers (nec),54,95,18
+occ1950_label,1850,1860,1870,1880,1900,1910
+Laborers (nec),54,95,18,7,43,61
+"Farm laborers, wage workers",0,0,0,269,82,76
+Mine operatives and laborers,0,0,0,0,0,11

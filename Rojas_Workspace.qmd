@@ -145,9 +145,6 @@ ddi_file <- list.files(file.path(datadir, "ipums"), pattern = "\\.xml$", full.na
 events <- tribble(
   ~year, ~event,
   1852,  "Railroad; Selma platted",
-  1886,  "Gas discovered near Eaton",
-  1900,  "Oil struck near Smithfield",
-  1904,  "Smithfield wells dry"
 )
 
 dir.create(datadir, recursive = TRUE, showWarnings = FALSE)
@@ -255,9 +252,9 @@ Replace `0` with the right ED numbers in `liberty_eds`, one row per year and ED.
 # Liberty Township in 1880, 1900 and 1910: its enumeration district (ED) numbers, from Section 5
 liberty_eds <- tribble(
   ~year, ~enumdist,
-    1880, 1651,
-    1900, 1643,
-    1910, 1738,
+    1880, 35000185,
+    1900, 35000046,
+    1910, 35000046,
 )
 ```
 
@@ -407,7 +404,10 @@ ggplot(group_shares, aes(x = year, y = percent, color = group)) +
        x = NULL, y = "Percent", color = "Group") +
   theme_minimal()
 ```
+```{r}
+ggsave("output/group_shares.png")
 
+```
 ::: callout-note
 ## Mind the gap
 

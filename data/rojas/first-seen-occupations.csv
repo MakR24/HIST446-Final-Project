@@ -1,34 +1,75 @@
 occupation_text,first_year,people
-blacksmiths,1850,18
-"brickmasons,stonemasons, and tile setters",1860,6
-"buyers and shippers, farm products",1870,3
+"apprentices, metalworking trades (nec)",1880,2
+at school/student,1880,284
+bakers,1900,1
+"barbers, beauticians, and manicurists",1880,8
+blacksmiths,1850,30
+bookkeepers,1900,3
+"brickmasons,stonemasons, and tile setters",1860,9
+"buyers and shippers, farm products",1870,8
 cabinetmakers,1850,5
-carpenters,1850,22
-clergymen,1860,3
-craftsmen and kindred workers (nec),1850,12
-"dressmakers and seamstresses, except factory",1860,1
-farmers (owners and tenants),1850,587
-inmate,1860,38
-keeps house/housekeeping at home/housewife,1860,303
-laborers (nec),1850,167
-lawyers and judges,1860,1
-"managers, officials, and proprietors (nec)",1850,20
-"millers, grain, flour, feed, etc",1850,11
-milliners,1870,1
+carpenters,1850,43
+clergymen,1860,9
+"cooks, except private household",1880,6
+craftsmen and kindred workers (nec),1850,14
+deliverymen and routemen,1910,1
+"dressmakers and seamstresses, except factory",1860,9
+dyers,1910,1
+electricians,1910,1
+express messengers and railway mail clerks,1900,3
+"farm laborers, wage workers",1880,427
+farmers (owners and tenants),1850,1291
+foremen (nec),1910,4
+"housekeepers, private household",1880,14
+hucksters and peddlers,1880,1
+inmate,1860,65
+invalid/disabled w/ no occupation reported,1900,1
+janitors and sextons,1900,2
+keeps house/housekeeping at home/housewife,1860,611
+laborers (nec),1850,278
+"laundresses, private household",1880,1
+lawyers and judges,1860,2
+"lumbermen, raftsmen, and woodchoppers",1900,1
+machinists,1910,8
+mail carriers,1900,5
+"managers and superintendants, building",1900,35
+"managers, officials, and proprietors (nec)",1850,79
+marshals and constables,1900,1
+"millers, grain, flour, feed, etc",1850,13
+milliners,1870,4
 millwrights,1860,1
-n/a (blank),1850,3042
-operative and kindred workers (nec),1850,11
-other non-occupation,1860,26
-"painters, construction and maintenance",1860,3
-"painters, except construction or maintenance",1870,1
-physicians and surgeons,1850,8
-plasterers,1870,2
-private household workers (nec),1860,4
-retired,1860,9
-salesmen and sales clerks (nec),1850,7
-sawyers,1870,1
-"shoemakers and repairers, except factory",1850,4
+mine operatives and laborers,1910,11
+"molders, metal",1910,1
+musicians and music teachers,1910,2
+n/a (blank),1850,5681
+newsboys,1910,1
+not yet classified,1900,9
+"nurses, professional",1910,1
+operative and kindred workers (nec),1850,36
+other non-occupation,1860,121
+"painters, construction and maintenance",1860,13
+"painters, except construction or maintenance",1870,3
+pharmacists,1880,1
+photographers,1910,1
+physicians and surgeons,1850,16
+plasterers,1870,6
+plumbers and pipe fitters,1910,1
+postmasters,1900,2
+private household workers (nec),1860,17
+retired,1860,44
+salesmen and sales clerks (nec),1850,19
+sawyers,1870,3
+"service workers, except private household (nec)",1880,1
+"shoemakers and repairers, except factory",1850,6
+stationary engineers,1900,28
+stationary firemen,1880,1
+"stenographers, typists, and secretaries",1900,2
 tailors and tailoresses,1850,5
-teachers (n.e.c.),1860,7
-truck and tractor drivers,1870,2
+teachers (n.e.c.),1860,34
+teamsters,1910,1
+telegraph operators,1880,3
+telephone operators,1910,3
+truck and tractor drivers,1870,5
+waiters and waitresses,1880,3
+watchmen (crossing) and bridge tenders,1880,1
 "weavers, textile",1850,1

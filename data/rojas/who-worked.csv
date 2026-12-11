@@ -12,3 +12,20 @@ year,sex_label,status,n,percent
 1870,Female,keeping house,293,63.6
 1870,Female,no occupation listed,164,35.6
 1870,Female,occupation listed,4,0.9
+1880,Male,at school,2,0.4
+1880,Male,no occupation listed,23,4.5
+1880,Male,occupation listed,485,95.1
+1880,Female,keeping house,303,63.4
+1880,Female,no occupation listed,99,20.7
+1880,Female,occupation listed,76,15.9
+1900,Male,at school,46,8.2
+1900,Male,no occupation listed,45,8
+1900,Male,occupation listed,473,83.9
+1900,Female,at school,58,10.4
+1900,Female,keeping house,3,0.5
+1900,Female,no occupation listed,450,80.9
+1900,Female,occupation listed,45,8.1
+1910,Male,no occupation listed,123,19.7
+1910,Male,occupation listed,502,80.3
+1910,Female,no occupation listed,538,94.4
+1910,Female,occupation listed,32,5.6
